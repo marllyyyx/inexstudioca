@@ -1,0 +1,98 @@
+﻿
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <section>
+<div class="success-img">
+  <img src="~/img/checked.png" alt="">
+
+</div>
+<div class="success-text">
+  <p>  Your information has been successfully submitted!
+  </p>
+<a href="/Home/Index">Back to Home Page</a>
+</div>
+  </section>
+  <style>
+    section{
+       width: 100%;
+       height: 90vh;
+       padding-top: 90px;
+    }
+    .success-img{
+      width: 100%;
+      height: 20vh;
+    }
+    .success-img img{
+      width: 10%;
+      height: 100%;
+      margin-left:45%;
+    }
+    .success-text{
+      width: 50%;
+      margin: auto;
+      text-align: center;
+      font-size: 40px;
+      font-weight: 600;
+      color: black;
+      height: auto;
+    }
+    .success-text a{
+      text-decoration: none;
+      font-size: 18px;
+      margin: auto;
+      font-weight: 500;
+      border-radius: 10px;
+      padding:20px 30px;
+      color: white;
+      background-color: #20BF55;
+    }
+    @@media screen and (max-width: 768px) {
+      section{
+       width: 100%;
+       height: 90vh;
+       padding-top: 90px;
+    }
+    .success-img{
+      width: 100%;
+      height: 13vh;
+    }
+    .success-img img{
+      width: 30%;
+      height: 100%;
+      margin-left:35%;
+    }
+    .success-text{
+      width: 90%;
+      margin: auto;
+      text-align: center;
+      font-size: 25px;
+      line-height: 40px;
+      font-family: 'poppins';
+      font-weight: 600;
+      color: black;
+      padding-top: 30px;
+
+    }
+    .success-text a{
+      text-decoration: none;
+      font-size: 18px;      font-family: 'poppins';
+
+      position: relative;top: 20px;
+
+      font-weight: 500;
+      border-radius: 10px;
+      padding: 20px;
+      color: white;
+      background-color: #20BF55;
+    }
+    }
+  </style>
+</body>
+</html>

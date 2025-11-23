@@ -1,0 +1,122 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] INEXSTUDIO</title>
+    <link rel="Website Icon" href="~/img/WhatsApp Image 2024-04-27 at 11.29.46_48ed5af2.png" type="png">
+
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+
+    <link rel="stylesheet" href="~/inexstudio.styles.css" asp-append-version="true" />
+    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-16600502760">
+    </script>
+    <script>
+        (function (w, d, s, l, i) {
+            w[l] = w[l] || []; w[l].push({
+                'gtm.start':
+                    new Date().getTime(), event: 'gtm.js'
+            }); var f = d.getElementsByTagName(s)[0],
+                j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+                    'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+        })(window, document, 'script', 'dataLayer', 'GTM-PDNXM6W9');</script>
+</head>
+<body>
+    <!--Start of Tawk.to Script-->
+    <script type="text/javascript">
+        var Tawk_API = Tawk_API || {}, Tawk_LoadStart = new Date();
+        (function () {
+            var s1 = document.createElement("script"), s0 = document.getElementsByTagName("script")[0];
+            s1.async = true;
+            s1.src = 'https://embed.tawk.to/66560106981b6c564775c6ea/1huvv805n';
+            s1.charset = 'UTF-8';
+            s1.setAttribute('crossorigin', '*');
+            s0.parentNode.insertBefore(s1, s0);
+        })();
+    </script>
+    <!--End of Tawk.to Script-->
+    <nav class="pcnav">
+        <img src="~/img/WhatsApp Image 2024-04-27 at 11.29.46_48ed5af2.png" alt="">
+  <ul class="nav">
+    <li class="nav-item">
+      <a class="nav-link active" aria-current="page" href="~/Home/Index">Home</a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link" href="~/Home/Index/#about">About</a>
+    </li>
+    <li class="nav-item dropdown">
+      <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" role="button" aria-expanded="false">Services</a>
+      <ul class="dropdown-menu">
+        <li><a class="dropdown-item" href="~/Home/exterior">Exterior Painting</a></li>
+        <li><a class="dropdown-item" href="~/Home/interior">Interior Painting</a></li>
+        <li><a class="dropdown-item" href="~/Home/coating">Decorative Coating</a></li>
+        <li><a class="dropdown-item" href="~/Home/interiordesign">3D Interior Design</a></li>
+        
+      </ul>
+    </li>
+  
+    <li class="nav-item">
+      <a class="nav-link" href="~/Home/Index/#contact">Contact</a>
+    </li>
+
+  </ul>
+        <a href="tel:16473383933 " class="callright">+1 (647) 338-3933</a>
+</nav>
+
+<nav class="navbar navbar-light fixed-top">
+  <div class="container-fluid">
+            <a class="navbar-brand" href="~/home/index"><img src="~/img/WhatsApp Image 2024-04-27 at 11.29.46_48ed5af2.png" alt=""></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasDarkNavbar" aria-controls="offcanvasDarkNavbar" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="offcanvas offcanvas-end text-bg-light" tabindex="-1" id="offcanvasDarkNavbar" aria-labelledby="offcanvasDarkNavbarLabel">
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title" id="offcanvasDarkNavbarLabel">INEX</h5>
+        <button type="button" class="btn-close btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+      </div>
+      <div class="offcanvas-body">
+        <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+          <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="~/Home/Index">Home</a>
+          </li>
+          <li class="nav-item">
+                            <a class="nav-link" href="~/Home/Index/#about">About</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Services
+            </a>
+            <ul class="dropdown-menu dropdown-menu-light">
+              <li><a class="dropdown-item" href="~/Home/exterior">Exterior Painting</a></li>
+        <li><a class="dropdown-item" href="~/Home/interior">Interior Painting</a></li>
+        <li><a class="dropdown-item" href="~/Home/coating">Decorative Coating</a></li>
+        <li><a class="dropdown-item" href="~/Home/interiordesign">3D Interior Design</a></li>           
+            </ul>
+             
+          </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="~/Home/Index/#contact">Contact</a>
+                        </li>
+        </ul>
+       
+      </div>
+    </div>
+  </div>
+</nav>
+            @RenderBody()
+
+    <footer class="border-top">
+        &copy; 2024 - INEX STUDIO 
+    </footer>
+    <noscript>
+        <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PDNXM6W9"
+                height="0" width="0" style="display:none;visibility:hidden"></iframe>
+    </noscript>
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>
